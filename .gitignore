@@ -1,0 +1,33 @@
+# R files
+.Rhistory
+.RData
+.Rproj.user
+*.Rproj
+
+# Output files
+*.png
+*.pdf
+*.jpg
+*.jpeg
+
+# Data files (optional - uncomment if you don't want to track data)
+# *.csv
+# *.graphml
+# *.gml
+
+# Results directories
+demo_results/
+results/
+
+# System files
+.DS_Store
+.Rproj.user
+*~
+
+# Temporary files
+*.swp
+*.swo
+*.tmp
+
+# Log files
+*.log
